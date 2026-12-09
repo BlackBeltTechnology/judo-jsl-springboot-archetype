@@ -23,9 +23,9 @@
         <surefire-version>3.5.1</surefire-version>
         <slf4j-version>2.0.16</slf4j-version>
 
-        <judo-tatami-jsl-version>1.1.4.20261207_170217_6ffb0127_develop</judo-tatami-jsl-version>
-        <judo-jsl-springboot-starter-version>1.0.4.20261207_170216_b61308d9_develop</judo-jsl-springboot-starter-version>
-        <judo-spring-maven-plugin-version>1.0.0.20261207_171013_5cd11090_develop</judo-spring-maven-plugin-version>
+        <judo-tatami-jsl-version>1.1.4.20261209_142647_f3b407ab_develop</judo-tatami-jsl-version>
+        <judo-jsl-springboot-starter-version>1.0.4.20261209_142653_471fad58_develop</judo-jsl-springboot-starter-version>
+        <judo-spring-maven-plugin-version>1.0.0.20261209_143229_d9d81a6d_develop</judo-spring-maven-plugin-version>
         <springboot-version>3.5.0</springboot-version>
         <generatedProjectDirectory>${project.build.testOutputDirectory}/projects/basic/project/</generatedProjectDirectory>
         <integrationTestDirectory>${project.build.testOutputDirectory}/it/</integrationTestDirectory>
