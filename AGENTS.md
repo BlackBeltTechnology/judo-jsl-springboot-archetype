@@ -68,7 +68,7 @@ What this one POM contributes:
   always pins the estate versions this build was cut against.
 - **`maven-invoker-plugin` 3.3.0** under `archetypeTest` — generates a project
   from the archetype and runs a full Maven build on it.
-- **Surefire 3.5.1**, **JaCoCo 0.8.12**, **Sonar 3.9.1.2184**, Logback 1.5.12 /
+- **Surefire 3.5.1**, **JaCoCo 0.8.16**, **Sonar 3.9.1.2184**, Logback 1.5.12 /
   SLF4J 2.0.16 — test execution, coverage, static analysis, logging.
 - Release plumbing: GPG signing plus the dummy / Judo-Nexus / Maven-Central
   deployment profiles.
