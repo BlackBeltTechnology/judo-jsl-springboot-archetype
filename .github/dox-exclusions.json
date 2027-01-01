@@ -1,0 +1,10 @@
+[
+  {
+    "path": "src/main/resources/archetype-resources",
+    "reason": "Shipped as it is, a file here would become part of the product: copied into every generated project"
+  },
+  {
+    "path": "src/test/resources/projects/basic",
+    "reason": "Test data: input or expected output that tests read or compare"
+  }
+]
